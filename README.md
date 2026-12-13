@@ -139,6 +139,8 @@ python prompt_ui.py
 <!-- TODO: add screenshots or a demo GIF here -->
 
 ---
+## demo video link
+https://youtu.be/aqngkqTl4oM
 
 ## 🔮 Future Scope
 
